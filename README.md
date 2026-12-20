@@ -8,6 +8,8 @@
 
 | 日期 | 标题 | 一句话 |
 |---|---|---|
+| 2026-12-20 | [同人创作的授权边界：《仙剑奇侠传》与《群侠传，启动！》](articles/2026-12-20-fan-works-licensing-xianjian-jynew.md) | 仙剑权利方与官方同人规范（非盈利二创、轻周边 2 万元门槛）；“解包 + AI 重制”逐环节的法律风险；开源项目 jynew 的授权条款；两种模式对比（公开资料整理，非法律意见） |
+| 2026-12-20 | [游戏素材买起来贵吗？以及“用 AI 批量生产素材再转卖”能不能做成生意](articles/2026-12-20-buying-assets-and-ai-asset-business.md) | Megascans、Fab、Synty、Unity 资源商店的价格与分成；买素材的隐性成本；AI 素材涌入商店与平台政策；为什么铺货难赚钱、谁在真正赚钱 |
 | 2026-12-20 | [中小团队怎么做游戏素材：工具链全景，以及 Blender 的能力边界](articles/2026-12-20-game-art-toolchain-blender.md) | 从原画到引擎的流程与各环节工具；买素材、外包、AI 三种省钱方式；三种工具组合；Blender 的强项与九项短板及业内补法 |
 | 2026-12-20 | [Godot 与 LayaAir：一个开源全球化，一个深耕国内小游戏](articles/2026-12-20-godot-laya.md) | Godot 的来历、基金会与 W4 Games、技术特点与局限；LayaAir 的演进、小游戏 3D 定位与国内小游戏引擎格局；两者对比与怎么选（引擎系列第三篇） |
 | 2026-12-20 | [Unity 二十年、对比 Unreal，以及游戏引擎行业的格局](articles/2026-12-20-unity-unreal-engine-landscape.md) | Unity 从工具公司到“引擎 + 广告”再到赢回开发者；与 Unreal 逐项对比；商业、开源、自研、平台型四类引擎与六个趋势（行业梳理） |
